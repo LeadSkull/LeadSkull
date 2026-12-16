@@ -1,6 +1,10 @@
 ![LeadSkull terminal banner: system online](./assets/leadskull.svg)
 
-I’m Skull. I like the part of a project where “what if?” becomes “let’s try it.”
+"Skull of Lead, Hearth of Steel, Never Back Down!"
+
+Got a project idea or something you think I should learn? [Send it my way](https://forms.gle/NPh1mkUQ6mAUWc3x7).
+
+Dislike my projects? Think I’m a shitty dev? Good. Swallow your pride and your hatred and tell me how to improve. Hell, offer to mentor me if you want. I’m learning on my own, and I don’t plan on being bad forever.
 
 ## `> ls projects`
 
@@ -14,3 +18,10 @@ I’m Skull. I like the part of a project where “what if?” becomes “let’
 - Terminal interfaces and retro visuals
 
 </details>
+
+## ⚠️ AI Disclaimer ⚠️
+
+1. As my skills improve, I’ll rely less on AI until I’m writing most of my code myself.
+2. My projects may contain AI-generated graphics, either as placeholders or as finished assets.
+3. My projects may contain AI-generated code. I’ll work to understand and review what I keep so my projects don’t turn into AI slop.
+4. Unless a project explicitly documents a security review and its scope, don’t assume any part of it has been audited or approved as secure. I’m still learning and looking to improve.
